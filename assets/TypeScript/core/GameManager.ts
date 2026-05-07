@@ -1,19 +1,14 @@
-import { _decorator, Component, Input, input, Node, } from 'cc';
+import { _decorator, Component, Node } from 'cc';
 const { ccclass, property } = _decorator;
 
 @ccclass('GameManager')
 export class GameManager extends Component {
-    starte() {
-        
-        
+    start() {
 
     }
-    
 
     update(deltaTime: number) {
         
-        
     }
 }
-
-
+
