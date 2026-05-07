@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cmd /c dir /b /s /a \"e:\\\\cocosproject\\\\KingdomRush\\\\profiles\")",
+      "PowerShell(cmd /c dir /b /s /a \"e:\\\\cocosproject\\\\KingdomRush\\\\temp\")"
+    ]
+  }
+}
